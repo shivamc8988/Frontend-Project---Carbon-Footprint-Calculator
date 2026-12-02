@@ -1,0 +1,17 @@
+[
+  { "id": "commute_shift", "category": "transport", "effort": "Medium", "title": "Take the metro or bus 2 days a week", "how": "Move two commute days from your own vehicle, cab or auto to the metro or a bus." },
+  { "id": "carpool", "category": "transport", "effort": "Medium", "title": "Carpool with one colleague or friend", "how": "Share the ride; the vehicle's emissions are split between the people in it." },
+  { "id": "flight_to_train", "category": "travel", "effort": "Medium", "title": "Replace one flight with an AC train", "how": "For trips under about 1,500 km, an overnight train is often as quick door to door." },
+  { "id": "ac_setpoint", "category": "energy", "effort": "Low", "title": "Set the AC to 26 °C", "how": "Each degree higher saves about 6% of AC energy (BEE). Use a fan with the AC." },
+  { "id": "bldc_fans", "category": "energy", "effort": "Medium", "title": "Switch to BLDC ceiling fans", "how": "BLDC fans use about 30 W instead of 75 W. One-time cost of about ₹3,000 per fan.", "oneTime": true },
+  { "id": "standby", "category": "energy", "effort": "Low", "title": "Switch off standby devices, use a geyser timer", "how": "Turn off TVs, set-top boxes and chargers at the plug; run the geyser only when needed." },
+  { "id": "solar", "category": "energy", "effort": "High", "title": "Get half your electricity from rooftop solar", "how": "Rooftop solar or a green-power plan from your DISCOM. Large one-time cost, subsidised under PM Surya Ghar.", "oneTime": true },
+  { "id": "meat_free", "category": "food", "effort": "Low", "title": "Go meat-free 2 days a week", "how": "Swap chicken, fish or mutton for dal, rajma, chana or paneer on two days." },
+  { "id": "less_red_meat", "category": "food", "effort": "Medium", "title": "Halve mutton and beef", "how": "Red meat has the highest footprint per serving by far; choose chicken, eggs or pulses instead." },
+  { "id": "food_waste", "category": "food", "effort": "Low", "title": "Stop wasting food", "how": "Plan meals, store leftovers and take smaller servings in the mess." },
+  { "id": "fewer_deliveries", "category": "food", "effort": "Low", "title": "Order delivery 2 times fewer a week", "how": "Cook or eat in the mess instead; saves packaging, the delivery ride and money." },
+  { "id": "second_hand", "category": "shopping", "effort": "Medium", "title": "Buy half your clothes second-hand or repair", "how": "Thrift, swap with friends, or repair; reused clothes avoid most manufacturing emissions." },
+  { "id": "bundle_orders", "category": "shopping", "effort": "Low", "title": "Bundle online orders", "how": "Combine orders and avoid same-day delivery to cut parcels by about 40%." },
+  { "id": "compost", "category": "shopping", "effort": "Medium", "title": "Segregate waste and compost kitchen scraps", "how": "Wet waste in a home or society composter avoids methane from landfills." },
+  { "id": "streaming", "category": "digital", "effort": "Low", "title": "Stream at lower resolution", "how": "Use HD instead of 4K on phones, download instead of re-streaming, and turn off autoplay." }
+]
